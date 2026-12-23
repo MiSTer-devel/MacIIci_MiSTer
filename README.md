@@ -1,5 +1,11 @@
 # Macintosh IIci for the [MiSTer Board](https://github.com/MiSTer-devel/Main_MiSTer/wiki)
 
+> **This repository is archived. The Macintosh IIci core now lives in
+> [MiSTer-devel/MacSE30_MiSTer](https://github.com/MiSTer-devel/MacSE30_MiSTer), with the SE/30
+> and IIcx, from release 20261223 on.** update_all fetches it from there; the core's files and
+> folders (`_Computer/MacIIci_<date>.rbf`, `games/MACIICI`) are unchanged. The readme below
+> describes release 20261125.
+
 An emulation core for the **Apple Macintosh IIci** running on MiSTer FPGA: the 25 MHz 68030
 Macintosh with built-in video, including Apple's Portrait Display.
 
